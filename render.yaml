@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: riffroom-analyser
+    runtime: node
+    plan: free
+    buildCommand: node --check analyser/server.js
+    startCommand: node analyser/server.js
+    healthCheckPath: /health
+    autoDeployTrigger: "off"
