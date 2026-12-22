@@ -914,7 +914,7 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 </pre></template>
-<script src="https://cruisnn.github.io/riffroom-guitar-loops/media-5ed5596f74760acf.js" integrity="sha384-XtVZb3R2Cs+Z6b0eIQ/Yc7WgyUH0hWlUcQ/dzQVuU7a6HOuJOvfHA1xHjpgnmuQT" crossorigin="anonymous"></script>
+<script src="https://cruisnn.github.io/riffroom-guitar-loops/media-eec336970c41098b.js" integrity="sha384-7sM2lwxBCYsC+SUwmFVIcU3wiaiAGhdbsQP0FBYJyiSMCN5GKJdlj55Qwhmj0qSt" crossorigin="anonymous"></script>
 <script>
 /*!
  * ONNX Runtime Web v1.17.3
@@ -1022,7 +1022,39 @@ globalThis.Music = (() => {
     if(track.video)out.push("https://www.youtube.com/watch?v="+track.video+"&t="+Math.floor(track.start+track.marks[start])+"s");
     return out.join("\n");
   }
-  return {builtins:[lemmo,govan],strings,labels,names,name,notes,seconds,tickAt,txt};
+  const jamopen={
+    id:"jamopen",title:"Opening A groove",artist:"Tomo Fujita & Michael Lemmo",
+    video:"7w9jMTQOlBc",source:"1958 Strat jam · Norman's Rare Guitars",
+    start:58.723, marks:[0,2.067,3.901,5.712,7.57],
+    cue:"Start on the low A. Keep the A chord tones moving, then catch the E and G# answers on the top strings. Close as the A bass returns.",
+    note:"This is the first clean pass after the count-in, from 0:58.7. Two Strats are mixed, so the tab follows the strongest guitar notes. Inner voices are approximate.",
+    events:[event(0,"5 - - - - -","A",1.5),event(4,"- 0 2 2 2 -","A",1.4),event(8,"- - - - - 5","",0.9),event(11,"4 - - - - -","",0.8),event(13,"- - - - - 5","",0.8),event(16,"- 0 2 2 2 -","A",1.5),event(18,"5 - - - - -","",0.8),event(20,"- - 7 6 - -","A",1.1),event(24,"- - - - 5 -","",0.8),event(27,"- 0 - - 5 -","A",1.0),event(28,"- - 6 - - -","",0.7),event(31,"4 - 4 4 - -","",1.0),event(32,"- - - 4 - -","",0.8),event(36,"- - 4 4 - -","",1.0),event(40,"- - - 4 - -","",0.8),event(43,"- - - - - 9","",0.8),event(45,"4 - - - - 9","",0.9),event(47,"- - - - - 9","",0.8),event(48,"- - 7 - - -","A",0.9),event(49,"7 - 7 6 5 -","A",1.3),event(52,"- - - - - 5","",0.8),event(56,"- - 7 6 - -","A",1.0),event(59,"7 - 7 6 5 5","A",1.4),event(61,"5 - 7 - - -","",0.8),event(63,"- 4 6 4 5 -","",1.0)]
+  };
+  const jamlead={
+    id:"jamlead",title:"High lead, 1:50",artist:"Tomo Fujita & Michael Lemmo",
+    video:"7w9jMTQOlBc",source:"1958 Strat jam · Norman's Rare Guitars",
+    start:110.225, marks:[0,1.858,3.692,5.526,7.361],
+    cue:"The lead jumps from E to the high E, F# and G#. Keep the C#m shape under it. Close on the returning E.",
+    note:"From 1:50. This is the first high-register solo phrase. The lower guitar keeps C#m and A shapes while the top line climbs.",
+    events:[event(0,"- - - - 5 -","",0.8),event(1,"- 4 6 4 - -","C#m",1.1),event(2,"- - - - 5 -","",0.7),event(5,"- - - - - 12","",0.9),event(8,"5 - - - 5 -","A",0.9),event(9,"- - - - - 14","",0.9),event(12,"- - - 4 5 -","",0.8),event(15,"- - 7 6 5 -","A",1.0),event(16,"5 - - - 5 4","A",1.0),event(18,"- - 7 - - -","",0.7),event(22,"- - - - - 16","",1.0),event(23,"- - - - 9 -","",0.8),event(24,"- - - - 5 -","",0.8),event(26,"- - - - - 16","",1.0),event(30,"- - - - - 16","",0.9),event(32,"- - - - 5 -","",0.8),event(34,"- 4 6 4 5 4","C#m",1.1),event(36,"- - - - 5 4","",0.8),event(38,"- - - - - 14","",0.9),event(40,"- - - 4 5 -","",0.8),event(41,"- - - - 9 -","",0.8),event(44,"- - - - 5 4","",0.8),event(48,"5 - 7 6 - 12","A",1.2),event(50,"- - - - 5 4","",0.8),event(52,"- - 7 6 5 4","A",1.0),event(54,"- - 7 6 9 12","",1.1),event(56,"- - 7 - 5 -","A",0.9),event(58,"- - 7 6 - 12","",1.0),event(60,"- - 7 - 5 12","",0.9),event(62,"- 4 6 4 9 12","",1.1)]
+  };
+  const jammid={
+    id:"jammid",title:"Climbing lead, 2:27",artist:"Tomo Fujita & Michael Lemmo",
+    video:"7w9jMTQOlBc",source:"1958 Strat jam · Norman's Rare Guitars",
+    start:147.006, marks:[0,1.834,3.668,5.503,7.36],
+    cue:"Wait for the climb: E, F#, G#, then back through F# and E. Close on the last E.",
+    note:"From 2:27. The top line walks up the high E string and back down. The other guitar stays on A and C#m.",
+    events:[event(0,"- - - - - 11","",0.8),event(2,"- - - - - 7","",0.8),event(4,"- - - - 9 -","",0.8),event(8,"- - - - 9 -","",0.8),event(10,"- - - - 9 -","",0.8),event(13,"- - - - - 12","",1.0),event(16,"- - - - 5 -","",0.8),event(20,"- - - - - 12","",0.9),event(21,"- - - - - 14","",0.9),event(24,"- - - - - 16","",1.1),event(27,"- - - - - 14","",0.9),event(29,"- - - - - 9","",0.8),event(31,"- - - - - 12","",1.0),event(32,"- - - - - 14","",0.9),event(36,"- - - - - 11","",0.9),event(38,"- - - - - 9","",0.8),event(39,"- - - - - 7","",0.8),event(44,"- - - - - 7","",0.8),event(45,"- - - - - 9","",0.8),event(48,"- - - - 7 -","",0.8),event(50,"- - - - 5 -","",0.8),event(52,"- - - - 7 -","",0.8),event(56,"- 0 2 2 2 -","A",1.2),event(58,"- - 7 6 - -","A",0.9),event(60,"- - - - 5 -","",0.8),event(63,"- - - - - 5","",0.8)]
+  };
+  const jamclose={
+    id:"jamclose",title:"Closing phrase, 5:37",artist:"Tomo Fujita & Michael Lemmo",
+    video:"7w9jMTQOlBc",source:"1958 Strat jam · Norman's Rare Guitars",
+    start:336.945, marks:[0,1.881,3.738,5.689,7.5],
+    cue:"Hit the high B, then C#, and settle through G#, F# and E. Close on the last E before the talking starts.",
+    note:"From 5:37, the last sung phrase before the jam ends. Keep the B and C# shapes short.",
+    events:[event(0,"- - - - - 7","",0.9),event(2,"- - 4 4 - 9","",0.9),event(4,"- - 4 - 4 9","",0.8),event(6,"4 - - - - 9","",0.8),event(8,"- - - 4 9 -","",0.8),event(9,"4 - - - - 9","",0.8),event(11,"- - - - 7 -","",0.8),event(13,"- - - - 5 -","",0.9),event(16,"7 - - 6 - -","C#m",1.0),event(22,"7 - 7 - 5 -","A",1.1),event(24,"- - - - 5 -","",0.8),event(26,"7 - 7 - - -","",0.8),event(28,"- - - - 5 -","",0.8),event(32,"- - - - 5 -","",0.8),event(34,"- - - - 2 -","",0.7),event(40,"- - - - 2 -","",0.8),event(42,"- - - 4 2 -","",0.8),event(48,"- - 6 6 - -","",0.9),event(51,"- - - 4 - -","",0.7),event(53,"- - - - 2 -","",0.7),event(55,"- - - - 5 -","",0.8),event(56,"- - - 4 5 -","",0.8),event(59,"- - - - 7 -","",0.8),event(61,"- - - - 4 -","",0.7)]
+  };
+  return {builtins:[lemmo,govan,jamopen,jamlead,jammid,jamclose],strings,labels,names,name,notes,seconds,tickAt,txt};
 })();
 
 </script>
@@ -2506,7 +2538,7 @@ function wire(){
   $("restore").onclick=restore;
   $("library").onclick=()=>library(sharedRiffs.has(track));$("range").onclick=chooseRange;$("export").onclick=exportMenu;
   $("guide").onclick=guide;$("test").onclick=checkMenu;$("import").onclick=()=>openImport();
-  $("credits").onclick=()=>modal("Credits & licences",'<p>Pitch detection uses Spotify Basic Pitch 0.4.0 and Microsoft ONNX Runtime Web 1.17.3. Type by DM Sans and IBM Plex Mono. Practice excerpts and stills are from the two linked performances.</p><p><a href="https://www.youtube.com/watch?v=XvNJb6zUa9Q" target="_blank" rel="noreferrer">Travel Light</a> by Jason Shaw, Audionautix, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>. Chord timing estimated with <a href="https://magic-chords.dev/" target="_blank" rel="noreferrer">Magic Chords</a>. The guitar arrangement is simplified.</p>'+$("licences").innerHTML);
+  $("credits").onclick=()=>modal("Credits & licences",'<p>Pitch detection uses Spotify Basic Pitch 0.4.0 and Microsoft ONNX Runtime Web 1.17.3. Type by DM Sans and IBM Plex Mono. Practice excerpts and stills are from the linked performances.</p><p><a href="https://www.youtube.com/watch?v=XvNJb6zUa9Q" target="_blank" rel="noreferrer">Travel Light</a> by Jason Shaw, Audionautix, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>. Chord timing estimated with <a href="https://magic-chords.dev/" target="_blank" rel="noreferrer">Magic Chords</a>. The guitar arrangement is simplified.</p>'+$("licences").innerHTML);
   window.addEventListener("resize",()=>{if(track){cacheWave();paint();}});
   window.addEventListener("keydown",e=>{
     if(!track||$("modal").open||e.ctrlKey||e.metaKey||e.altKey||e.target.matches("input,select,textarea,#theme"))return;
@@ -2538,7 +2570,7 @@ async function init(){
     if(location.hash==="#cruise")library(true);
     if(location.hash==="#find")openImport();
     if(location.hash==="#try")songPicker(travelLight,"XvNJb6zUa9Q",0);
-    if(location.hash==="#jam")songPicker(stratsJam,"7w9jMTQOlBc",60);
+    if(location.hash==="#jam")choose(Music.builtins.find(t=>t.id==="jamopen"));
     if(location.hash.startsWith("#riff="))receiveLoop(location.hash);
   }
   route();
@@ -2822,7 +2854,7 @@ const stratsJam={"duration":388.516,"bpm":129.199,"beats":[11.447,11.889,12.33,1
 async function findYouTube(url,id) {
   const from=songTime(url);
   if(id==="XvNJb6zUa9Q")return songPicker(travelLight,id,from);
-  if(id==="7w9jMTQOlBc")return songPicker(stratsJam,id,from||60);
+  if(id==="7w9jMTQOlBc"){await choose(Music.builtins.find(t=>t.id==="jamopen"));notice("Opened the saved jam loops from this performance.");return;}
   const cached=tracks.find(t=>t.youtubeId===id&&t.songData);
   if(cached)return songPicker(cached.songData,id,from);
   if(!songEndpoint)return pageHelp(url,analysisError("unavailable"));
@@ -3073,7 +3105,7 @@ function openImport(file){
     '<div class="or">or</div><label class="drop" for="file" tabindex="0" role="button">'+icon("upload")+'Choose a file or drop it here<small>Audio, video or a chord analysis JSON file</small></label><input id="file" hidden type="file" accept="audio/*,video/*,.m4a,.mov,.flac,.ogg,.json"><p>Files stay on this device. No guitar or mic needed.</p>');
   $("writeChords").onclick=writeChords;
   $("exampleSong").onclick=()=>songPicker(travelLight,"XvNJb6zUa9Q",0);
-  $("exampleJam").onclick=()=>songPicker(stratsJam,"7w9jMTQOlBc",60);
+  $("exampleJam").onclick=()=>choose(Music.builtins.find(t=>t.id==="jamopen"));
   document.querySelector(".drop").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();$("file").click();}};
   $("file").onchange=e=>{const f=e.target.files?.[0];if(f)loadFile(f,f.name);};
   if($("capture"))$("capture").onclick=captureTab;

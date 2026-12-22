@@ -1,6 +1,6 @@
 # Riffroom
 
-[Find a loop](https://cruisnn.github.io/riffroom-guitar-loops/#find) · [Cruise’s riffs](https://cruisnn.github.io/riffroom-guitar-loops/#cruise) · [Try Travel Light](https://cruisnn.github.io/riffroom-guitar-loops/#try) · [Tomo and Lemmo jam from 1:00](https://cruisnn.github.io/riffroom-guitar-loops/#jam)
+[Find a loop](https://cruisnn.github.io/riffroom-guitar-loops/#find) · [Cruise’s riffs](https://cruisnn.github.io/riffroom-guitar-loops/#cruise) · [Try Travel Light](https://cruisnn.github.io/riffroom-guitar-loops/#try) · [Tomo and Lemmo jam loops](https://cruisnn.github.io/riffroom-guitar-loops/#jam)
 
 Practise guitar with looping playback, chord names, editable tablature and optional microphone feedback. Record the rhythm first. To add bass, play the indicated guitar frets with your pedal set one octave down. Switch the effect off to play a lead. Select **Mute my part** to rehearse over the other instruments.
 
