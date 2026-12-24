@@ -1,4 +1,4 @@
-# Riffroom
+# Hank
 
 [Find a loop](https://cruisnn.github.io/riffroom-guitar-loops/#find) · [Cruise’s riffs](https://cruisnn.github.io/riffroom-guitar-loops/#cruise) · [Try Travel Light](https://cruisnn.github.io/riffroom-guitar-loops/#try) · [Tomo and Lemmo jam loops](https://cruisnn.github.io/riffroom-guitar-loops/#jam)
 
@@ -12,7 +12,7 @@ The browser analyses local files with Basic Pitch. It can also open a direct med
 
 For other public YouTube videos the optional cloud service submits the video ID to [Magic Chords](https://magic-chords.dev/api) and requests a display title from YouTube. It discards the playlist and tracking parameters. Only timings, chords, supported detected notes and the title come back to the player. Results are kept in memory for up to an hour. The music service has its own [privacy policy](https://magic-chords.dev/privacy). Use public music you have permission to analyse for personal, non-commercial practice.
 
-The guitar audio is synthesized. Where there is no detected bass, Riffroom plays the chord roots. A song may have no reliable lead. Listen across the join and adjust your section before saving. You can also import a Magic Chords JSON export with song duration and timed chord segments.
+The guitar audio is synthesized. Where there is no detected bass, Hank plays the chord roots. A song may have no reliable lead. Listen across the join and adjust your section before saving. You can also import a Magic Chords JSON export with song duration and timed chord segments.
 
 ## Optional cloud service
 
@@ -22,4 +22,4 @@ Use a workspace with no payment method to avoid overage bills. [Render’s free 
 
 ## Credits
 
-The two study excerpts are credited to Michael Lemmo and Guthrie Govan in the player. [Travel Light by Jason Shaw, Audionautix](https://www.youtube.com/watch?v=XvNJb6zUa9Q) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Riffroom uses a simplified guitar arrangement with estimated timing. Third-party software and font licences are available in the player.
+The two study excerpts are credited to Michael Lemmo and Guthrie Govan in the player. [Travel Light by Jason Shaw, Audionautix](https://www.youtube.com/watch?v=XvNJb6zUa9Q) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Hank uses a simplified guitar arrangement with estimated timing. Third-party software and font licences are available in the player.
